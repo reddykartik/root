@@ -23,7 +23,7 @@
           matplotlib seaborn notebook
           ipython xgboost
         ];
-      })];
+      })] ++ [ pkgs.kind pkgs.kubectl pkgs.k3s ];
     };
   };
 }
